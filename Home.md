@@ -1,5 +1,5 @@
 # Welcome to the mp3-media wiki!
-I am starting this project to exercise my skills on clean architecture, clean code, and Acceptance Test Driven Development. This system is in the business of adding and editing MP3 files' tags. 
+I am starting this project to exercise my skills on clean architecture, clean code, and Acceptance Test Driven Development **(ATDD)**. This system is in the business of adding and editing MP3 files' tags. 
 
 ## Road Map
 ### Business Rules
@@ -8,5 +8,9 @@ The first element of the system is its core: the business rules and data. Robert
 ### Entities
 The two critical business rules or entities are **MP3 Files** and **ID3 V2 metadata tags**; these two entities will not change, both are the central core of the system architecture and do not depend on any other architectural element.
 
+### User Cases
+The next architectural element are the user case **inter-actors**. There would be one inter-actor per each user case.
 
+### User Case One
+   
  
