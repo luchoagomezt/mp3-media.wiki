@@ -1,4 +1,4 @@
-# Welcome to the mp3_lover wiki!
+# Welcome to the mp3-media wiki!
 I am starting this project to exercise my skills on clean architecture, clean code, and Acceptance Test Driven Development. This system is in the business of adding and editing MP3 files' tags. 
 
 ## Road Map
