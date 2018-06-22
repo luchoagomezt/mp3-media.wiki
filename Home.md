@@ -3,7 +3,10 @@ I am starting this project to exercise my skills on clean architecture, clean co
 
 ## Road Map
 ### Business Rules
-The first element of the system is its core: the business rules and data. Robert Martin in his book "Clean Architecture" defines business rules as the rules and procedures that make or save money to the business. 
+The first element of the system is its core: the business rules and data. Robert Martin in his book "Clean Architecture" defines business rules as the rules and procedures that make or save money to the business.
+
+### Entities
+The two critical business rules or entities are **MP3 Files** and **ID3 V2 metadata tags**; these two entities will not change, both are the central core of the system architecture and do not depend on any other architectural element.
 
 
  
