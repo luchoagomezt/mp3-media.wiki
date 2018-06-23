@@ -12,5 +12,13 @@ The two critical business rules or entities are **MP3 Files** and **ID3 V2 metad
 The next architectural element are the user case **inter-actors**. There would be one inter-actor per each user case.
 
 ### User Case One
+The user invokes the executable jar file, for instance as follows:
+java -jar id3tool /path/file.mp3
+
+The command returns a json string that could be empty If the mp3 file does not contain ID3 metadata tags:
+{"title":"the title", "artist":"the artitst"}
+
+
+
    
  
